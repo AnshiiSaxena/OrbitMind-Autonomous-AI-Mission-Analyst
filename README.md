@@ -12,6 +12,10 @@ The main idea behind this project is to make the process of monitoring satellite
 
 The project combines machine learning, large language models and a simple dashboard to demonstrate how AI can assist in satellite mission monitoring.
 
+## Dashboard Preview
+
+![Orbit Mind Dashboard](<Screenshot 2026-12-04 012035.png>)
+
 ## What It Does
 
 - Generates sample satellite telemetry data.
