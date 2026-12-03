@@ -82,5 +82,7 @@ This project currently works with simulated satellite telemetry data. It is a de
 ## Author
 
 **Anshi Saxena**
+
 Sir M Visvesvaraya Institute Of Technology
+
 Computer Science and Engineering
