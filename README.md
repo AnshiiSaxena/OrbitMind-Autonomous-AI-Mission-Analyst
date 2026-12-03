@@ -1,6 +1,6 @@
 # Orbit Mind – Autonomous AI Mission Analyst
 
-**A college major project by Anshi Saxena**
+**An AI project by Anshi Saxena**
 
 **College:** Sir M Visvesvaraya Institute Of Technology
 
